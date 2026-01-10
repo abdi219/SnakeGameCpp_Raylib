@@ -5,14 +5,14 @@ I made it to practice game loops, rendering, and collision logic while exploring
 
 ## Visuals
 
-<div style="display: flex; gap: 24px; align-items: center;">
+<div style="display: flex; gap: 50px; align-items: center;">
   <img
     src="https://github.com/user-attachments/assets/7e544a3b-43aa-4d17-be4e-ea602cc26a45"
-    style="width: 300px; height: 220px; object-fit: cover;"
+    style="width: 300px; height: 300px; object-fit: cover;"
   />
   <img
     src="https://github.com/user-attachments/assets/da3fb74d-269a-4643-8693-3bb2a580ae73"
-    style="width: 300px; height: 220px; object-fit: cover;"
+    style="width: 300px; height: 300px; object-fit: cover;"
   />
 </div>
 
