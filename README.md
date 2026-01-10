@@ -5,11 +5,17 @@ I made it to practice game loops, rendering, and collision logic while exploring
 
 ## Visuals
 
-
-<img width="896" height="923" alt="image" src="https://github.com/user-attachments/assets/6365e4f3-d26e-4ab2-9ac8-7aacadabf563" />
-
-<img width="892" height="921" alt="image" src="https://github.com/user-attachments/assets/da3fb74d-269a-4643-8693-3bb2a580ae73" />
-
+<div align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/7e544a3b-43aa-4d17-be4e-ea602cc26a45"
+    width="350"
+    style="margin-right: 20px;"
+  />
+  <img 
+    src="https://github.com/user-attachments/assets/da3fb74d-269a-4643-8693-3bb2a580ae73"
+    width="350"
+  />
+</div>
 
 ---
 
