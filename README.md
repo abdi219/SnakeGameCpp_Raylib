@@ -3,6 +3,14 @@
 This is a simple but fun **Snake Game** built using **C++** and **Raylib**.  
 I made it to practice game loops, rendering, and collision logic while exploring how Raylib handles graphics and audio.
 
+## Visuals
+
+
+<img width="896" height="923" alt="image" src="https://github.com/user-attachments/assets/6365e4f3-d26e-4ab2-9ac8-7aacadabf563" />
+
+<img width="892" height="921" alt="image" src="https://github.com/user-attachments/assets/da3fb74d-269a-4643-8693-3bb2a580ae73" />
+
+
 ---
 
 ## Features
